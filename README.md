@@ -1,4 +1,4 @@
-# Evidence-Based Multimodal RAG System (Phases 1–4)
+# NexusRAG System (Phases 1–4)
 
 A local, end-to-end **document-understanding and cross-modal retrieval engine** that connects information across **text, tables, images, charts, and diagrams** with verifiable claim-level `[E#]` citations and anti-hallucination guardrails.
 
